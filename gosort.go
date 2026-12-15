@@ -1,5 +1,5 @@
 // Nijat Jafarli 251ADB125
-// Resources used: <every AI tool, website and book you used; details in comments where you used them>
+// Resources used: ChatGPT (OpenAI), used for understanding Go concepts and debugging the implementation.
 
 package main
 
